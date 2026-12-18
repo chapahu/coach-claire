@@ -1,0 +1,9 @@
+# Ce dépôt est PUBLIC : aucune donnée personnelle de Claire ni de Hugo, aucun chemin du PC de Hugo.
+# Les instructions du projet (avec les chemins locaux) restent sur le PC de Hugo.
+CLAUDE.md
+# Identifiants Strava de Claire : jamais dans Git (ils sont dans le dossier .strava-claire du profil de Hugo)
+.strava-claire/
+*.secret.json
+routine/strava-etat.json
+.claude/settings.local.json
+node_modules/

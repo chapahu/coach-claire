@@ -1,0 +1,28 @@
+{
+  "_note": "Exemple inventé pour tester la page (?demo). Les vraies données de Claire sont dans le dépôt privé coach-claire-data.",
+  "updated_at": "2026-12-18T07:10:00+01:00",
+  "course": { "nom": "HOKA Semi de Paris", "date": "2027-03-07", "depart": "09:00", "objectif": "1h50" },
+  "courses": ["2026-12-01", "2026-12-03", "2026-12-06", "2026-12-08", "2026-12-10", "2026-12-13", "2026-12-15"],
+  "efforts": [
+    { "id": "s-1005", "strava_id": 1005, "date": "2026-12-15", "heure": "18:40", "sport": "Run", "titre": "Fractions 5 × 3'", "seance": "S3-V", "distance_km": 8.2, "duree": "47:05", "allure": "5:44/km", "denivele": 22, "fc": 158, "splits": ["6:21", "6:15", "5:12", "5:40", "5:08", "5:35", "5:10", "6:30"], "analyse": "**En bref** : fractions bien tenues, 4:38 à 4:44 sur les 5 × 3'. La dernière était la plus rapide, c'est bon signe.\n\n**Pour la prochaine** : pars un peu moins vite sur la première, tu étais à 4:31." },
+    { "id": "s-1004", "strava_id": 1004, "date": "2026-12-13", "heure": "10:05", "sport": "Run", "titre": "Sortie longue du dimanche", "seance": "S2-L", "distance_km": 10.1, "duree": "1:04:30", "allure": "6:23/km", "denivele": 48, "fc": 146, "splits": ["6:35", "6:28", "6:24", "6:20", "6:22", "6:19", "6:25", "6:18", "6:21", "6:12"], "analyse": "Sortie longue pile dans l'EF : 6:23 de moyenne, régulière du début à la fin.\n\nC'est exactement ce qu'on veut : tu finis en ayant de la marge." },
+    { "id": "s-1003", "strava_id": 1003, "date": "2026-12-10", "heure": "07:30", "sport": "Run", "titre": "Footing + lignes droites", "seance": "S2-T", "distance_km": 6.3, "duree": "39:40", "allure": "6:18/km", "fc": 143, "analyse": "Footing facile et 4 lignes droites bien relâchées. Rien à redire." },
+    { "id": "s-1002", "strava_id": 1002, "date": "2026-12-08", "heure": "18:50", "sport": "Run", "titre": "6 × 2'", "seance": "S2-V", "distance_km": 7.1, "duree": "41:10", "allure": "5:48/km", "fc": 155, "analyse": "Les 6 × 2' entre 4:36 et 4:45 : c'est propre." }
+  ],
+  "run": {
+    "coach": { "ecrit_le": "2026-12-18T07:10:00+01:00", "accroche": "Belle séance de fractions mardi : tu es dans les clous.", "texte": "Belle séance de fractions mardi : tu es dans les clous.\n\nIl te reste le tempo (15' à 5:27) et la sortie longue de 11 km. Avec ton cours hier soir, le tempo passe **samedi**, et la sortie longue dimanche.\n\nSemaine prochaine, on allège (S4) : profite des fêtes." },
+    "planning": { "jours_cours": ["jeu"], "pourquoi": "son cours du jeudi soir" },
+    "seances": {
+      "S1-V": { "fait_le": "2026-12-01", "statut": "fait", "realise": "5,2 km · 6 × 1' entre 4:52 et 5:01." },
+      "S1-T": { "fait_le": "2026-12-03", "statut": "fait", "realise": "5,0 km en EF." },
+      "S1-L": { "fait_le": "2026-12-06", "statut": "fait", "realise": "9,1 km à 6:25." },
+      "S2-V": { "fait_le": "2026-12-08", "statut": "fait", "effort_id": "s-1002", "realise": "7,1 km · 6 × 2' à 4:40 de moyenne." },
+      "S2-T": { "fait_le": "2026-12-10", "statut": "fait", "effort_id": "s-1003", "realise": "6,3 km · footing et 4 lignes droites." },
+      "S2-L": { "fait_le": "2026-12-13", "statut": "fait", "effort_id": "s-1004", "realise": "10,1 km à 6:23." },
+      "S3-V": { "fait_le": "2026-12-15", "statut": "fait", "effort_id": "s-1005", "realise": "8,2 km · 5 × 3' entre 4:38 et 4:44." },
+      "S3-T": { "jour": "2026-12-19", "conseil": "15' à 5:27, pas plus vite : c'est l'allure marathon, pas la semi.", "conseil_detail": "Échauffe-toi vraiment les 2,5 km, tranquille.\n\nSur les 15', cale-toi sur 5:27 dès la première minute : la montre bipera si tu pars trop vite." }
+    },
+    "semaines": { "S3": "Ton cours tombe jeudi : tempo samedi, sortie longue dimanche." },
+    "reponse": { "note_id": "2026-12-16T18:00:00.000Z", "ecrit_le": "2026-12-16T19:10:00+01:00", "note": "Je ne pourrai pas courir le 24 et le 25.", "changements": ["S4 : les 3 séances avant le 24, ou le week-end du 26-27."], "message": "Aucun souci, la semaine est allégée : 3 séances courtes, faciles à caser." }
+  }
+}

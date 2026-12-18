@@ -1,0 +1,49 @@
+/* Coach Claire : ce qui s'ajoute au CSS de la page Course (style.css, repris de Coach Théo) */
+/* Pas de barre d'onglets : seulement la place du bas de l'iPhone ; le ciel passe sous la barre d'état */
+body { padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px)); }
+.sky-in { top: calc(18px + env(safe-area-inset-top, 0px)); }
+.sky.sp { height: calc(230px + env(safe-area-inset-top, 0px)); }
+.sky.sp .sky-svg { height: calc(230px + env(safe-area-inset-top, 0px)); }
+.cx-subh { padding-top: calc(26px + env(safe-area-inset-top, 0px)); }
+.cxp-in { padding-bottom: env(safe-area-inset-bottom, 0px); }
+/* Écran du jeton */
+.ct-setup .cx-help { margin: 8px 0 12px; }
+.ct-input { width: 100%; font: 500 16px/1.3 var(--sans); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+.ct-input:focus { outline: none; border-color: var(--accent); }
+.ct-save { margin-top: 12px; width: 100%; }
+/* Le coach n'est pas encore passé */
+.ct-wait { margin-bottom: 10px; }
+.ct-wait p { margin: 6px 0 0 !important; font-size: 14px; line-height: 1.5; color: var(--muted); }
+/* Liens discrets du bas (Actualiser, Changer de jeton) */
+.ct-link { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; }
+/* Questions du coach (première fois) */
+.ct-hello .coach-send { margin-top: 12px; }
+.ct-ql { display: block; margin-top: 14px; }
+.ct-ql b { display: block; font-size: 14px; }
+.ct-ql span { display: block; font-size: 12.5px; color: var(--muted); margin: 2px 0 6px; line-height: 1.4; }
+.ct-q { width: 100%; font: 500 15px/1.4 var(--sans); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; resize: vertical; }
+.ct-q:focus { outline: none; border-color: var(--accent); }
+.cxp-b > .ct-save { margin: 16px 0 6px; }
+.ct-save { display: block; text-align: center; color: var(--accentInk); font: 600 14px var(--sans); padding: 12px 18px; border-radius: 99px; }
+.ct-save:disabled { color: var(--muted); }
+/* Coach Claire : la prochaine séance, sa fiche « Sur ta montre », les séances sans jour fixe */
+.cc-watch { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 14px; padding: 12px; }
+.cc-watch-steps { margin: 14px 0 0; padding: 0; list-style: none; counter-reset: st; }
+.cc-watch-steps > li { counter-increment: st; position: relative; padding: 12px 12px 12px 44px; margin-bottom: 8px; border-radius: 14px; background: var(--cx-card2, var(--surface2)); }
+.cc-watch-steps > li::before { content: counter(st); position: absolute; left: 12px; top: 12px; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); color: var(--accentInk, #fff); font: 700 12px/22px var(--sans); text-align: center; }
+.cc-watch-steps b { display: block; font-size: 14.5px; }
+.cc-watch-steps span { display: block; font-size: 13px; line-height: 1.45; color: var(--muted); margin-top: 2px; }
+.cc-watch-steps .pv { display: inline; color: var(--cx-pv, var(--accent)); font-weight: 600; }
+.cc-in { margin: 8px 0 0; padding: 0; list-style: none; }
+.cc-in li { padding: 8px 0 0 12px; border-left: 2px solid var(--line); margin-top: 6px; }
+.cc-k b { font-size: 12.5px; letter-spacing: 0; }
+.cx-row .cc-k { width: 52px; }
+.cx-row:has(.cc-k) { grid-template-columns: 52px 4px 1fr 26px; }
+.cc-dd { color: var(--muted); font-weight: 500; }
+.cc-lines { line-height: 1.6; }
+.cx-ft .s { display: block; font-size: 11px; color: var(--muted); margin-top: 2px; }
+.cx-ft b small { font-size: 12px; font-weight: 600; color: var(--muted); }
+.cx-week .cx-wd { width: 54px; }
+.phb { grid-template-columns: 1fr 1fr; }
+.phb div { padding: 9px 12px; }
+.phb b { font-size: 15px; }
